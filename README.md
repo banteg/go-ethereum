@@ -150,7 +150,7 @@ docker run -d --name ethereum-node -v /Users/alice/ethereum:/root \
 ```
 
 This will start `geth` in snap-sync mode with a DB memory allowance of 1GB, as the
-above command does.  It will also create a persistent volume in your home directory for
+above command does. It will also create a persistent volume in your home directory for
 saving your blockchain as well as map the default ports. There is also an `alpine` tag
 available for a slim version of the image.
 
